@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src\src\buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src\src\hook.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src\src\trampoline.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src\src\hde\hde64.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6646EDD9-3B4C-3499-958E-44D2D2FCE4B7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

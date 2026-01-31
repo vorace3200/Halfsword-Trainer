@@ -1,0 +1,3 @@
+C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate.dir
+C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/ZERO_CHECK.dir

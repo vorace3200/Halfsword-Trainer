@@ -1,0 +1,150 @@
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/tmp/minhook-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/tmp/minhook-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/tmp/minhook-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\4DC0A9C9A77F0CEE16892C09EDB1D5CE\MINHOOK-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\dll\Documents\Dumper\trainer_new\build\_deps\minhook-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\26A54D17E74836A5F5BF45C3D1CDCD24\MINHOOK-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/CMakeFiles/Debug/minhook-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/minhook-populate-prefix/src/minhook-populate-stamp/Debug/minhook-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKEFILES\E82B60691F575EE954F31D31EAB72999\MINHOOK-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\DLL\DOCUMENTS\DUMPER\TRAINER_NEW\BUILD\_DEPS\MINHOOK-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild -BC:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild --check-stamp-file C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

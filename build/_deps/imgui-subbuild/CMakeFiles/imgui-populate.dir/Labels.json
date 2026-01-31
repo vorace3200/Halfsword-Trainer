@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/63265053ae2668ef90bae1a4889a71ae/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/a3a7152fe51b3e0178f9a83817e4cbe2/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/imgui-subbuild/CMakeFiles/fde10d3b40dd46b02b0e11d731176072/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/dll/Documents/Dumper/trainer_new/build/cmake_install.cmake",
-		"C:/Users/dll/Documents/Dumper/trainer_new/build/_deps/minhook-build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
